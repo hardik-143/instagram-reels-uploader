@@ -3,5 +3,6 @@
   "captionHash": "fdc10beb3946f010600e7dca26f0a74dbc3bf59f7a326dc5a04bd2ff81046bb6",
   "releaseAsset": "what-if-you-visited-indias-only-volcano-20ba1c08ea9871a9.mp4",
   "containerId": "17946320631385607",
-  "phase": "container_created"
+  "phase": "publish_requested",
+  "requestedAt": "2026-11-29T12:37:52.714Z"
 }
