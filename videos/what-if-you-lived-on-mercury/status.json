@@ -3,5 +3,6 @@
   "captionHash": "31f618b706a8804ba002feed430b02e197b7ad273a0e42ca07b10d139ab3b520",
   "releaseAsset": "what-if-you-lived-on-mercury-3734cfafc47e99ea.mp4",
   "containerId": "17946451713385607",
-  "phase": "container_created"
+  "phase": "publish_requested",
+  "requestedAt": "2026-11-30T12:41:27.035Z"
 }
