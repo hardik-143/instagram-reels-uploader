@@ -3,5 +3,6 @@
   "captionHash": "aceaff27fd8bc27e8a9a9e475f17172af7ce0a3fdba35f029fc4592c01a25ead",
   "releaseAsset": "what-if-earth-were-flat-99a73b12f01f3b4f.mp4",
   "containerId": "17946541935385607",
-  "phase": "container_created"
+  "phase": "publish_requested",
+  "requestedAt": "2026-12-01T04:46:21.257Z"
 }
