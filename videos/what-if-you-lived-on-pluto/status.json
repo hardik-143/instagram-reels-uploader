@@ -3,5 +3,6 @@
   "captionHash": "b88a16a8492eef3ee85f8b525f46ea2c8f84e3a95c1a0f90e28e8e1807c23232",
   "releaseAsset": "what-if-you-lived-on-pluto-d950cf7f534ca282.mp4",
   "containerId": "17946804804385607",
-  "phase": "container_created"
+  "phase": "publish_requested",
+  "requestedAt": "2026-12-03T04:46:16.212Z"
 }
