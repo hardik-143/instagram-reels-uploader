@@ -3,5 +3,6 @@
   "captionHash": "83454fe5f23da48c94cc7101cc6613ab62f6f1e2d8994384a43b25c7d1b92d9c",
   "releaseAsset": "what-if-you-went-to-space-without-a-spacesuit-9cb10e53bdd4dfd8.mp4",
   "containerId": "17947176840385607",
-  "phase": "container_created"
+  "phase": "publish_requested",
+  "requestedAt": "2026-12-06T04:37:06.570Z"
 }
