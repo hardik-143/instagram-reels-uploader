@@ -3,5 +3,6 @@
   "captionHash": "c8c0359231f823942f939376b4051b7163edfa72a03062ccaaf0853db80a89cf",
   "releaseAsset": "what-if-every-cell-in-your-body-got-replaced-c62c6985ce3ed4fc.mp4",
   "containerId": "17947229793385607",
-  "phase": "container_created"
+  "phase": "publish_requested",
+  "requestedAt": "2026-12-06T12:37:18.269Z"
 }
