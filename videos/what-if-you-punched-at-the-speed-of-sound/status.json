@@ -3,5 +3,6 @@
   "captionHash": "0053a2bdb14dcdfb8c41fab308d4d70d9420c02942cb15ea2ccff0601068b46e",
   "releaseAsset": "what-if-you-punched-at-the-speed-of-sound-1dc34ad4f93eab71.mp4",
   "containerId": "17947321602385607",
-  "phase": "container_created"
+  "phase": "publish_requested",
+  "requestedAt": "2026-12-07T04:39:59.847Z"
 }
