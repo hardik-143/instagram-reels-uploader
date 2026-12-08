@@ -3,5 +3,6 @@
   "captionHash": "54b26e6fa2f80b737e1afbdfa3474fe03d3465cc47d0ec87d596f55caa2fc07e",
   "releaseAsset": "what-if-railway-tracks-had-no-stones-0acd8bdc0591ce94.mp4",
   "containerId": "17947445460385607",
-  "phase": "container_created"
+  "phase": "publish_requested",
+  "requestedAt": "2026-12-08T04:37:46.362Z"
 }
