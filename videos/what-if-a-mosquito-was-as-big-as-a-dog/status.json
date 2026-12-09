@@ -3,5 +3,6 @@
   "captionHash": "1287052b9a2077460a0b1a1ec93ee2095e7279209af5690772403f58fbf371b5",
   "releaseAsset": "what-if-a-mosquito-was-as-big-as-a-dog-e1a7f224bd4eade6.mp4",
   "containerId": "17947590873385607",
-  "phase": "container_created"
+  "phase": "publish_requested",
+  "requestedAt": "2026-12-09T04:42:57.443Z"
 }
