@@ -3,5 +3,6 @@
   "captionHash": "e6c6636783af27836857b316df68303a5aa8234333330d63fee19f6aa65d6758",
   "releaseAsset": "what-if-you-stepped-into-quicksand-422b6c872c316063.mp4",
   "containerId": "17947883730385607",
-  "phase": "container_created"
+  "phase": "publish_requested",
+  "requestedAt": "2026-12-11T12:46:43.693Z"
 }
